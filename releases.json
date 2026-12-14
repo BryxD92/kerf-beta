@@ -7,19 +7,19 @@
     "repo": "kerf-beta"
   },
   "latest": {
-    "version": "2.0.0-beta.17",
-    "tag": "v.2.0.0-beta.17",
-    "releasedAt": "2026-11-25",
-    "file": "KERF-Workshop-Quoter-2.0.0-beta.17-Setup.exe",
+    "version": "2.0.0-beta.18",
+    "tag": "v.2.0.0-beta.18",
+    "releasedAt": "2026-12-14",
+    "file": "KERF-Workshop-Quoter-2.0.0-beta.18-Setup.exe",
     "sizeMb": 98,
-    "url": "https://github.com/BryxD92/kerf-beta/releases/download/v.2.0.0-beta.17/KERF-Workshop-Quoter-2.0.0-beta.17-Setup.exe",
+    "url": "https://github.com/BryxD92/kerf-beta/releases/download/v.2.0.0-beta.18/KERF-Workshop-Quoter-2.0.0-beta.18-Setup.exe",
     "windows": {
-      "version": "2.0.0-beta.17",
-      "tag": "v.2.0.0-beta.17",
-      "releasedAt": "2026-11-25",
-      "file": "KERF-Workshop-Quoter-2.0.0-beta.17-Setup.exe",
+      "version": "2.0.0-beta.18",
+      "tag": "v.2.0.0-beta.18",
+      "releasedAt": "2026-12-14",
+      "file": "KERF-Workshop-Quoter-2.0.0-beta.18-Setup.exe",
       "sizeMb": 98,
-      "url": "https://github.com/BryxD92/kerf-beta/releases/download/v.2.0.0-beta.17/KERF-Workshop-Quoter-2.0.0-beta.17-Setup.exe"
+      "url": "https://github.com/BryxD92/kerf-beta/releases/download/v.2.0.0-beta.18/KERF-Workshop-Quoter-2.0.0-beta.18-Setup.exe"
     },
     "mac": {
       "version": "2.0.0-beta.10",
@@ -32,7 +32,10 @@
       "zipUrl": "https://github.com/BryxD92/kerf-beta/releases/download/v.2.0.0-beta.10/KERF-Workshop-Quoter-2.0.0-beta.10-arm64.zip"
     },
     "notes": [
-      "Windows 2.0.0-beta.17 — Statistics Fatturato pie: floating window, drag and resize; the stats bar stays visible. Mac download stays 2.0.0-beta.10",
+      "Windows 2.0.0-beta.18 — Statistics sheet complete: expenses, archive, and weeks. Earnings = GI minus expenses. Mac download stays 2.0.0-beta.10",
+      "Carica does not replace a sheet that already has weeks, expenses, or an archive",
+      "After saving the archive, the start date applies. Changing the date no longer freezes the window",
+      "Statistics Fatturato pie: small floating window, drag and resize; the stats bar stays visible",
       "KERF icon on installer, shortcuts and taskbar (not the Electron atom). After install: unpin leftover Electron KERF from the taskbar. Quotes and settings stay in %APPDATA%\\KERF Workshop Quoter",
       "Manual line items (voci a mano): type description, quantity and unit price — billed exactly as typed",
       "Manual-only quotes: totals are the typed prices. No silent office or prep minutes added",
@@ -45,6 +48,14 @@
     ]
   },
   "history": [
+    {
+      "version": "2.0.0-beta.17",
+      "releasedAt": "2026-11-25",
+      "notes": [
+        "Windows 2.0.0-beta.17 — Statistics Fatturato pie: floating window, drag and resize; the stats bar stays visible. Mac download stays 2.0.0-beta.10",
+        "KERF icon on installer, shortcuts and taskbar (not the Electron atom). After install: unpin leftover Electron KERF from the taskbar. Quotes and settings stay in %APPDATA%\\KERF Workshop Quoter"
+      ]
+    },
     {
       "version": "2.0.0-beta.16",
       "releasedAt": "2026-11-24",
